@@ -1,0 +1,17 @@
+BitAnime Pro v147.3 — Premium Android Hero
+===========================================
+
+1) WebIntoApp-এ এই source ZIP import করুন।
+2) Android WebView-এ Internet/remote image access চালু রাখুন।
+3) Anime with bannerImage: 16:9 landscape hero.
+4) Anime without bannerImage: exact cover poster, uncropped (contain).
+5) Banner fail করলে একই title-এর cover fallback হবে; অন্য anime-এর image নয়।
+6) Watch progress রাখার জন্য app data clear করবেন না।
+
+এই ZIP APK নয়। Android APK তৈরি করতে WebIntoApp-এ project build করতে হবে।
+
+পরীক্ষা:
+- 320/360/390/430px viewport-এ horizontal overflow পাওয়া যায়নি।
+- 11টি inline JS syntax check পাস।
+- Hero component lint-এ 0 floor fail এবং 0 warn।
+- Local preview-তে remote image network পাওয়া যায়নি; live Android image-fetch test বাকি।
